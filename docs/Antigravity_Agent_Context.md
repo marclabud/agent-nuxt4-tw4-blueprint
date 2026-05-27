@@ -16,7 +16,10 @@
 - [Vorgaben zum CSS-Framework: z.B. Tailwind v4 custom theme]
 
 ## 4. API Contract & Schnittstellen
-- [Hier stehen die genauen JSON-Payloads und REST-Endpoints]
+- **Automatische OpenAPI-Dokumentation**: Da das Backend auf FastAPI basiert, wird die Schnittstellen-Spezifikation (Endpoints, Payloads, Schemas und Pydantic-Modelle) vollständig automatisch generiert.
+  - **Swagger UI**: Die interaktive API-Dokumentation ist lokal unter [http://localhost:8000/docs](http://localhost:8000/docs) erreichbar.
+  - **Raw OpenAPI Schema**: Die maschinenlesbare Schnittstellenbeschreibung ist unter `http://localhost:8000/openapi.json` abrufbar.
+- **Nutzung durch Agenten**: Nutze primär die automatisch generierten OpenAPI-Spezifikationen zur Code-Generierung und Schnittstellen-Verifikation, statt manuelle Listen im Repositorium zu pflegen.
 
 ## 5. Deployment & Localdev
 - **Entwicklungs-Server**: Starte die gesamte Anwendung (Frontend & Backend) parallel aus dem Stammverzeichnis mittels:

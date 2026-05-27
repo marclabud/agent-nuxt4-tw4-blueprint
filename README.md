@@ -68,7 +68,7 @@ pnpm dev
 ## 🤖 Der goldene Pfad für autonome Agenten
 
 1.  **Spezifikation definieren**: Befülle [specs/business/business-spec.md](specs/business/business-spec.md) mit deinen fachlichen Anforderungen und ASCII-Mockups.
-2.  **API Contracts festlegen**: Trage die API-Endpunkte und Style-Tokens in [docs/Antigravity_Agent_Context.md](docs/Antigravity_Agent_Context.md) ein.
+2.  **API Contracts festlegen**: Nutze FastAPIs automatisch generierte OpenAPI-Dokumentation (Swagger UI unter `http://localhost:8000/docs`), um Schnittstellen-Verträge und Pydantic-Modelle dynamisch zu definieren, und hinterlege ergänzende Style-Tokens in [docs/Antigravity_Agent_Context.md](docs/Antigravity_Agent_Context.md).
 3.  **Agenten starten**: Übergib das Repository an den **Antigravity 2.0-Agenten**. Er liest die Leitfäden, versteht die Architektur und beginnt autonom mit dem Bau der App!
 
 ---
