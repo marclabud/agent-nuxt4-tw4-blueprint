@@ -9,6 +9,7 @@ Ein **standardisiertes Git-Starter-Template** für die moderne Fullstack-Entwick
 *   📦 **pnpm Workspaces**: Saubere Monorepo-Verwaltung gepinnt auf `pnpm@10.33.0` über Corepack.
 *   🎨 **Modernes Frontend**: Nuxt 4 (Vue 3, TypeScript), Tailwind CSS v4, `@nuxt/ui` v4 und `@nuxtjs/seo`.
 *   🔌 **Elegantes Backend**: Python 3.13, FastAPI und die native Integration des **Google Agent Development Kit (ADK) 2.0**.
+*   ⚙️ **Agenten-Konfiguration**: Der Mock-Agent im Backend wird flexibel über den System-Prompt in `Apps/Backend/prompts/system_mock_agent.md` gesteuert und konfiguriert.
 *   🤖 **AI Onboarding Ready**: Feste Pfade und standardisierte Schnittstellen-Verträge ermöglichen reibungsloses agentenbasiertes Coding.
 *   ✨ **Premium Design System**: Vordefinierte Design-Tokens (Warm Off-White Sand) direkt im Tailwind CSS v4 `@theme` eingebettet.
 
@@ -24,7 +25,8 @@ agent-nuxt4-tw4-blueprint/
 │       ├── main.py           # FastAPI Web Server Entrypoint
 │       ├── agent_service.py  # ADK Agent Definition & Inference Loop
 │       ├── llm_service.py    # LLMProvider Model Resolver
-│       └── models.py         # Pydantic Schemas (RecipeResponse, etc.)
+│       ├── models.py         # Pydantic Schemas (ExampleAIResponse, etc.)
+│       └── prompts/          # System-Prompts für den Agenten (z.B. system_mock_agent.md)
 ├── specs/
 │   └── business/
 │       └── business-spec.md  # Fachliche Anforderungen (Single Source of Truth)
