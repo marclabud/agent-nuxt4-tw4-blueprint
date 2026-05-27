@@ -5,7 +5,7 @@ import os
 
 load_dotenv()
 
-from agent-service import run_mock_agent
+from agent_service import run_mock_agent
 from models import ExampleAIResponse
 
 app = FastAPI(
