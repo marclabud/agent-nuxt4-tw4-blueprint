@@ -5,8 +5,8 @@ import os
 
 load_dotenv()
 
-from agent_service import generate_recipes
-from models import RecipeResponse
+from agent_service import run_mock_agent
+from models import ExampleAIResponse
 
 app = FastAPI(
     title="agent-nuxt4-tw4-blueprint API",
@@ -36,16 +36,13 @@ async def health():
         "status": "healthy"
     }
 
-@app.post("/recipes/generate", response_model=RecipeResponse)
-async def generate_recipes_endpoint(ingredients: list[dict]):
+@app.post("/agent/run", response_model=ExampleAIResponse)
+async def run_agent_endpoint(input_data: dict):
     """
-    Triggers recipe generation from a list of ingredient dictionary structures.
+    Triggers agent inference for generic input data.
     """
-    if not ingredients:
-        raise HTTPException(status_code=400, detail="Ingredients list cannot be empty.")
-        
     try:
-        response = await generate_recipes(ingredients)
+        response = await run_mock_agent(input_data)
         return response
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Agent Inference Error: {str(e)}")
